@@ -1,0 +1,22 @@
+footer {
+    background-color: whitesmoke;
+}
+
+#footer_items {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 3% 20px 3%;
+    align-items: center;
+}
+
+#copyright {
+    color: black;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 600px) {
+    #footer_items {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
